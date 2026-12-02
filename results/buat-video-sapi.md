@@ -58,4 +58,4 @@ Total: 50 detik, 1500 frame.
 - Adegan 2 dipakai apa adanya: gambar lama yang ada di repo, yaitu dua sapi berhadapan dengan hati pink di atasnya. Perbaikan adegan 2 di `assets/sapi/perbaikan-adegan-2-sapi.md` belum dikerjakan, karena tugas ini memerintahkan pakai apa adanya dulu.
 - File gambar storyboard asli tidak diubah.
 - Tidak ada narasi yang dikarang dan tidak ada musik yang ditambahkan, karena tidak ada file musik yang jelas sumbernya.
-- Push ke GitHub: lihat status di bawah laporan ini setelah commit — dicatat terpisah saat push dilakukan.
+- Push ke GitHub: berhasil. Commit `f1547fc`, `main` 0849efe..f1547fc, `git push origin main` exit 0.
