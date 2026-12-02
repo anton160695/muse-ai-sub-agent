@@ -1,0 +1,33 @@
+# Dependensi
+node_modules/
+__pycache__/
+*.pyc
+
+# Build dan output
+dist/
+build/
+*.log
+
+# File sistem dan editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Kredensial dan rahasia — JANGAN PERNAH dikomit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+*secret*
+*token*
+
+# File sementara
+tmp/
+temp/
+*.tmp
