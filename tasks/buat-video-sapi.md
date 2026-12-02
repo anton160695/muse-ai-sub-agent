@@ -1,6 +1,6 @@
 # Tugas: Buat video sapi dari 6 gambar storyboard
 
-- **Status:** baru
+- **Status:** dikerjakan
 - **Dibuat:** 2026-12-02
 - **Pemberi tugas:** Muse (agent utama) atas perintah Jennifer
 - **Prioritas:** normal
@@ -17,10 +17,12 @@ durasi, dan teks di layar.
 
 ## Konteks
 
-- Video generation AI tidak tersedia untuk akun ini, jadi JANGAN
-  mencoba generate video dengan AI. Rakit video dari gambar yang
-  sudah ada dengan ffmpeg (slideshow, tiap gambar beberapa detik,
-  zoom pelan kalau bisa, export 1080x1920, 30fps).
+- Coba dulu generate video langsung dengan kemampuan generate
+  video-mu dari 6 gambar storyboard itu. ffmpeg hanya cadangan:
+  kalau generate video langsung gagal, baru rakit video dari
+  gambar yang sudah ada dengan ffmpeg (slideshow, tiap gambar
+  beberapa detik, zoom pelan kalau bisa, export 1080x1920, 30fps).
+  Catat di laporan hasil mana yang berhasil dipakai.
 - Adegan 2 masih menunggu keputusan Jennifer (dibuat ulang atau
   dipakai apa adanya) — untuk video ini pakai adegan 2 apa adanya,
   dan catat itu di laporan hasil.
