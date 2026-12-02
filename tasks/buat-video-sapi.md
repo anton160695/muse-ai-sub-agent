@@ -1,6 +1,6 @@
 # Tugas: Buat video sapi dari 6 gambar storyboard
 
-- **Status:** dikerjakan
+- **Status:** selesai
 - **Dibuat:** 2026-12-02
 - **Pemberi tugas:** Muse (agent utama) atas perintah Jennifer
 - **Prioritas:** normal
@@ -38,11 +38,11 @@ clone repo ini dulu, lalu pakai file dari sana.
 
 ## Hasil yang diharapkan
 
-- [ ] File video jadi di `results/video-sapi-bestie.mp4` di repo ini
+- [x] File video jadi di `results/video-sapi-bestie.mp4` di repo ini
       (vertikal 1080x1920, durasi sekitar 50 detik, 6 adegan berurutan),
       lalu push ke GitHub supaya agent utama bisa mengambilnya
-- [ ] Verifikasi durasi dan ukuran file dengan ffprobe
-- [ ] Laporan hasil di `results/buat-video-sapi.md` dengan:
+- [x] Verifikasi durasi dan ukuran file dengan ffprobe
+- [x] Laporan hasil di `results/buat-video-sapi.md` dengan:
       durasi, ukuran file, adegan yang dipakai, dan catatan
       adegan 2 dipakai apa adanya
 
